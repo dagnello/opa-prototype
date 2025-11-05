@@ -1,0 +1,47 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Authentication Service",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "fastapi_authentication_service.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Authorization Service",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "fastapi_authorization_service.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Petstore Service",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "fastapi_petstore_service.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Integration tests",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "pytest",
+            "args": ["-v", "e2e_tests/e2e_petstore_tests.py"],
+            "justMyCode": false,
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
